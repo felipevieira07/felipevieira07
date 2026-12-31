@@ -2,16 +2,16 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0f172a,100:00f7ff&height=220&section=header&text=FELIPE%20GABRIEL%20VIEIRA%20MEIRA&fontSize=34&fontColor=00f7ff&animation=fadeIn&fontAlignY=35&desc=FULL%20STACK%20DEVELOPER%20%7C%20COMPUTER%20SCIENCE&descSize=16&descAlignY=55&descColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:0f172a,100:00f7ff&height=220&section=header&text=FELIPE%20GABRIEL%20VIEIRA%20MEIRA&fontSize=34&fontColor=00f7ff&animation=fadeIn&fontAlignY=35&desc=STUDYING%20FULL%20STACK%20%7C%20COMPUTER%20SCIENCE&descSize=16&descAlignY=55&descColor=ffffff" width="100%"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Initializing+Felipe's+developer+system...;Loading+JavaScript+modules...;React+interface+online...;Node.js+backend+connected...;Git+%26+GitHub+protocols+ready...;Looking+for+an+internship+in+tech...;Welcome+to+my+digital+interface+%F0%9F%96%A5%EF%B8%8F" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Initializing+Felipe's+developer+system...;Loading+JavaScript+modules...;React+interface+loading...;Node.js+backend+connected...;Git+%26+GitHub+protocols+ready...;Looking+for+an+internship+in+tech...;Welcome+to+my+digital+interface+%F0%9F%96%A5%EF%B8%8F" alt="Typing Animation"/>
 
 <br><br>
 
 <img src="https://img.shields.io/badge/STATUS-ONLINE-00f7ff?style=for-the-badge&logo=statuspage&logoColor=black"/>
-<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-8b5cf6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-STUDYING%20FULL%20STACK-8b5cf6?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/AGE-20-111827?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/UNI--FACEF-COMPUTER%20SCIENCE-111827?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/BUSCANDO-EST%C3%81GIO%20EM%20TI-00f7ff?style=for-the-badge"/>
@@ -48,7 +48,7 @@ $ ./initialize-felipe.sh
 
 Olá! Me chamo **Felipe Gabriel Vieira Meira**, tenho **20 anos** e sou estudante de **Bacharelado em Ciência da Computação no Uni-FACEF**, atualmente no **5º semestre**.
 
-💻 Atualmente estou focado em **desenvolvimento web**, estudando e desenvolvendo projetos utilizando **HTML, CSS, JavaScript, React e Node.js**. Na faculdade também uso **Python** e pratico lógica e algoritmos.
+💻 Atualmente estou focado em **desenvolvimento web**, estudando e desenvolvendo projetos utilizando **HTML, CSS, JavaScript, React e Node.js**. Estou **estudando a área de desenvolvimento Full Stack** na faculdade e em projetos próprios. Na faculdade também uso **Python** e pratico lógica e algoritmos.
 
 🛠️ No meu dia a dia também utilizo **Git, GitHub, VS Code e NPM** para desenvolver, organizar e versionar meus projetos.
 
@@ -71,9 +71,10 @@ Olá! Me chamo **Felipe Gabriel Vieira Meira**, tenho **20 anos** e sou estudant
 ║  STATUS     : ONLINE         ║
 ║  MODE       : DEVELOPMENT    ║
 ║  STACK      : FULL STACK     ║
+║  LEVEL      : STUDENT        ║
 ║                              ║
 ║  JAVASCRIPT : ONLINE   ✓     ║
-║  REACT      : ONLINE   ✓     ║
+║  REACT      : LEARNING       ║
 ║  NODE.JS    : ONLINE   ✓     ║
 ║  PYTHON     : ONLINE   ✓     ║
 ║  GIT        : ONLINE   ✓     ║
@@ -125,6 +126,7 @@ LANGUAGES
 ├── HTML5
 ├── CSS3
 ├── JavaScript
+├── TypeScript
 └── Python
 
 FRAMEWORKS & RUNTIME
@@ -141,11 +143,10 @@ LEARNING
 └── SQL Server
 
 BASIC KNOWLEDGE
-├── Java
-└── TypeScript
+└── Java
 
 CURRENT MODE
-└── FULL STACK DEVELOPMENT
+└── STUDYING FULL STACK DEVELOPMENT
 ```
 
 ---
@@ -239,7 +240,7 @@ Repositório de estudos e implementações de **Estruturas de Dados e Algoritmos
 
 **Uni-FACEF / Programming**
 
-Repositório acadêmico relacionado à disciplina de **Paradigmas de Programação II**.
+Repositório acadêmico da disciplina de **Paradigmas de Programação II**, com um site desenvolvido ao longo das aulas usando **TypeScript**.
 
 **STATUS:** `ACADEMIC PROJECT`
 
