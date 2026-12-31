@@ -6,7 +6,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Initializing+Felipe's+developer+system...;Loading+JavaScript+modules...;React+interface+online...;Node.js+backend+connected...;Git+%26+GitHub+protocols+ready...;Welcome+to+my+digital+interface+%F0%9F%96%A5%EF%B8%8F" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Initializing+Felipe's+developer+system...;Loading+JavaScript+modules...;React+interface+online...;Node.js+backend+connected...;Git+%26+GitHub+protocols+ready...;Looking+for+an+internship+in+tech...;Welcome+to+my+digital+interface+%F0%9F%96%A5%EF%B8%8F" alt="Typing Animation"/>
 
 <br><br>
 
@@ -14,6 +14,7 @@
 <img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-8b5cf6?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/AGE-20-111827?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/UNI--FACEF-COMPUTER%20SCIENCE-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUSCANDO-EST%C3%81GIO%20EM%20TI-00f7ff?style=for-the-badge"/>
 
 </div>
 
@@ -45,13 +46,15 @@ $ ./initialize-felipe.sh
 > Turning ideas into code.
 ```
 
-Olá! Me chamo **Felipe Gabriel Vieira Meira**, tenho **20 anos** e sou estudante de **Bacharelado em Ciência da Computação no Uni-FACEF**.
+Olá! Me chamo **Felipe Gabriel Vieira Meira**, tenho **20 anos** e sou estudante de **Bacharelado em Ciência da Computação no Uni-FACEF**, atualmente no **5º semestre**.
 
-💻 Atualmente estou focado em **desenvolvimento web**, estudando e desenvolvendo projetos utilizando **HTML, CSS, JavaScript, React e Node.js**.
+💻 Atualmente estou focado em **desenvolvimento web**, estudando e desenvolvendo projetos utilizando **HTML, CSS, JavaScript, React e Node.js**. Na faculdade também uso **Python** e pratico lógica e algoritmos.
 
 🛠️ No meu dia a dia também utilizo **Git, GitHub, VS Code e NPM** para desenvolver, organizar e versionar meus projetos.
 
-🚀 Meu objetivo é evoluir constantemente como desenvolvedor, construir aplicações cada vez mais completas e transformar ideias em experiências digitais modernas, funcionais e intuitivas.
+🧾 Trabalho no setor de **faturamento** de uma empresa, emitindo e corrigindo **notas fiscais eletrônicas (NF-e)** e acompanhando o estoque no sistema. Isso me dá uma visão real de como um sistema de gestão é usado no dia a dia.
+
+🚀 Meu objetivo é evoluir constantemente como desenvolvedor, construir aplicações cada vez mais completas e transformar ideias em experiências digitais modernas, funcionais e intuitivas. **Estou buscando estágio na área de tecnologia.**
 
 </td>
 
@@ -72,8 +75,10 @@ Olá! Me chamo **Felipe Gabriel Vieira Meira**, tenho **20 anos** e sou estudant
 ║  JAVASCRIPT : ONLINE   ✓     ║
 ║  REACT      : ONLINE   ✓     ║
 ║  NODE.JS    : ONLINE   ✓     ║
+║  PYTHON     : ONLINE   ✓     ║
 ║  GIT        : ONLINE   ✓     ║
 ║  GITHUB     : ONLINE   ✓     ║
+║  SQL SERVER : LEARNING       ║
 ║                              ║
 ╚══════════════════════════════╝
 ```
@@ -97,7 +102,7 @@ Olá! Me chamo **Felipe Gabriel Vieira Meira**, tenho **20 anos** e sou estudant
 
 ### `> BACKEND & RUNTIME`
 
-<img src="https://skillicons.dev/icons?i=nodejs" />
+<img src="https://skillicons.dev/icons?i=nodejs,python" />
 
 <br><br>
 
@@ -119,7 +124,8 @@ Olá! Me chamo **Felipe Gabriel Vieira Meira**, tenho **20 anos** e sou estudant
 LANGUAGES
 ├── HTML5
 ├── CSS3
-└── JavaScript
+├── JavaScript
+└── Python
 
 FRAMEWORKS & RUNTIME
 ├── React
@@ -130,6 +136,13 @@ TOOLS
 ├── GitHub
 ├── VS Code
 └── NPM
+
+LEARNING
+└── SQL Server
+
+BASIC KNOWLEDGE
+├── Java
+└── TypeScript
 
 CURRENT MODE
 └── FULL STACK DEVELOPMENT
@@ -148,6 +161,8 @@ CURRENT MODE
 | ⚡ **JavaScript** | Lógica e interatividade                |
 |   ⚛️ **React**   | Interfaces modernas e componentizadas  |
 |  🟢 **Node.js**  | Aplicações e APIs backend              |
+|   🐍 **Python**  | Lógica, algoritmos e estudos na faculdade |
+|  🗄️ **SQL Server** | Banco de dados (em aprendizado)       |
 |    🔀 **Git**    | Controle de versão                     |
 |   🐙 **GitHub**  | Versionamento e colaboração            |
 |  💻 **VS Code**  | Ambiente de desenvolvimento            |
@@ -308,6 +323,8 @@ Estou constantemente desenvolvendo novos projetos para praticar tecnologias, alg
 [05] █████████████░░░░░░░░░  Estudar Paradigmas de Programação
 [06] ███████████░░░░░░░░░░░  Criar projetos Full Stack
 [07] ██████████░░░░░░░░░░░░  Melhorar UI/UX
+[08] ████████░░░░░░░░░░░░░░  Aprender SQL Server
+[09] ████████████████████░░  Conquistar um estágio em tecnologia
 
 > NEXT TARGET:
 
